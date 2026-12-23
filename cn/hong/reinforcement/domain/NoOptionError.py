@@ -1,0 +1,2 @@
+class NoOptionError(Exception):
+    pass

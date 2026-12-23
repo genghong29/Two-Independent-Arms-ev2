@@ -1,0 +1,3 @@
+class STAT:
+    CLOCKWISE, ANTICLOCKWISE, PREC = True, False, 10
+    IDLE, PROCESSING, COMPELETED = (1, 0, 0), (0, 1, 0), (0, 0, 1)

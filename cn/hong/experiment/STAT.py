@@ -1,0 +1,8 @@
+
+
+
+class STAT:
+
+    GAMMA, EPSILON = 0.98, 0.1
+
+    WEIGHT_UPDATE_PERIOD = 20

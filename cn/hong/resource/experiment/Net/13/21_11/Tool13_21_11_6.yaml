@@ -1,0 +1,17 @@
+move_time: 4.0
+pick_time: 6.0
+place_time: 6.0
+
+type-1_wafer:
+  time_range: 20.0 50.0
+  step_num: 2
+  chamber_num: 3
+  step1: PC1 PC2
+  step2: PC3
+
+type-2_wafer:
+  time_range: 20.0 50.0
+  step_num: 2
+  chamber_num: 2
+  step1: PC4
+  step2: PC5
